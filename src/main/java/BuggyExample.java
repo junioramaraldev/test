@@ -1,23 +1,17 @@
 public class BuggyExample {
 
-    public static int divide(int a, int b) {
-
-        if (b == 0) {
-
-            return -1; // Should throw an exception, not return -1
-
-        }
-
-        return a / b;
-
-    }
-
     public static void main(String[] args) {
 
-        int result = divide(10, 0);
+        String name = null;
 
-        System.out.println("Result: " + result); // This will crash due to division by zero
+        System.out.println(name.length());
 
+        int x = 10;
+
+        if (x == 10) {
+            System.out.println("Value is 10");
+        }
+
+        int unusedVariable = 100;
     }
-
 }
